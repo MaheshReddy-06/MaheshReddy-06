@@ -32,25 +32,27 @@ I'm a computer science student who enjoys building software and solving problems
 
 ---
 
+
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Languages & Frontend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,react" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,react&perline=5&size=100" />
 </p>
 
 ### ⚙️ Backend & Databases
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=django,mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=django,mysql,mongodb&perline=3&size=100" />
 </p>
 
 ### ☁️ Cloud & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,git,github" />
+  <img src="https://skillicons.dev/icons?i=aws,git,github&perline=3&size=100" />
 </p>
+
 
 ---
 
