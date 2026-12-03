@@ -33,25 +33,39 @@ I'm a computer science student who enjoys building software and solving problems
 ---
 
 
+
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Languages & Frontend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,react&perline=5&size=100" />
+  <img src="https://skillicons.dev/icons?i=python" width="85" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=html" width="85" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=css" width="85" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=js" width="85" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=react" width="85" />
 </p>
+
+<br/>
 
 ### ⚙️ Backend & Databases
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=django,mysql,mongodb&perline=3&size=100" />
+  <img src="https://skillicons.dev/icons?i=django" width="85" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mysql" width="85" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mongodb" width="85" />
 </p>
+
+<br/>
 
 ### ☁️ Cloud & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,git,github&perline=3&size=100" />
+  <img src="https://skillicons.dev/icons?i=aws" width="85" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=git" width="85" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" width="85" />
 </p>
+
 
 
 ---
