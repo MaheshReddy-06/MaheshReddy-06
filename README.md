@@ -25,7 +25,7 @@
 I'm a computer science student who enjoys building software and solving problems. Right now I'm sharpening my full stack skills and working through data structures and algorithms, with an eye on AI projects and web applications that scale.
 
 - 🎓 **Education:** B.Tech in Computer Science & Engineering, SR University
-- 🌱 **Currently learning:** Full Stack Development and DSA
+- 🌱 **Currently learning:** Full Stack Development and AI
 - 🛠️ **Skilled in:** Python, SQL, HTML, CSS, JavaScript, Django
 - 🤖 **Interested in:** AI projects and scalable web applications
 - 📬 **Reach me:** [maheshreddy1755@gmail.com](mailto:maheshreddy1755@gmail.com)
