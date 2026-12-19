@@ -108,13 +108,6 @@ Uncomment this block and fill it in once you're ready to show projects.
 
 ---
 
-## 🎯 Current Focus
-
-- 📚 Learning **Full Stack Development**
-- 🧩 Practicing **Data Structures & Algorithms**
-- 🚀 Building toward **scalable web & ai applications**
-
----
 
 ## 📞 Connect With Me
 
