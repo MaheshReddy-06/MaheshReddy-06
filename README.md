@@ -20,15 +20,17 @@
 
 ## 👨‍💻 About Me
 
-**B.Tech CSE Student** | SR University 🇮🇳
+I'm a Computer Science undergraduate at **SR University**, passionate about backend development, software engineering, and building practical AI-powered applications.
 
-I'm a computer science student who enjoys building software and solving problems. Right now I'm sharpening my full stack skills and working through data structures and algorithms, with an eye on AI projects and web applications that scale.
+Currently focused on strengthening my skills in **Backend Development, API Engineering, and Artificial Intelligence**, while exploring ways to build scalable and intelligent software solutions.
 
 - 🎓 **Education:** B.Tech in Computer Science & Engineering, SR University
-- 🌱 **Currently learning:** Full Stack Development and AI
-- 🛠️ **Skilled in:** Python, SQL, HTML, CSS, JavaScript, Django
-- 🤖 **Interested in:** AI projects and scalable web applications
-- 📬 **Reach me:** [maheshreddy1755@gmail.com](mailto:maheshreddy1755@gmail.com)
+- 💻 **Languages:** Python, JavaScript, SQL
+- ⚙️ **Technologies:** Django, React, REST APIs, HTML, CSS
+- 🤖 **Currently exploring:** Backend Engineering, Artificial Intelligence, AI Integration
+- 📬 **Contact:** [maheshreddy1755@gmail.com](mailto:maheshreddy1755@gmail.com)
+
+I enjoy developing backend systems, building intelligent applications, and turning ideas into practical software solutions.
 
 ---
 
