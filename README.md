@@ -96,9 +96,9 @@ Uncomment this block and fill it in once you're ready to show projects.
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.shion.dev/api?username=MaheshReddy-06&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=MaheshReddy-06&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
-<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MaheshReddy-06&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Top Languages" />
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MaheshReddy-06&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
 
 <br/>
 
