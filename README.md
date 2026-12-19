@@ -106,8 +106,6 @@ Uncomment this block and fill it in once you're ready to show projects.
 
 </div>
 
----
-
 
 ## 📞 Connect With Me
 
